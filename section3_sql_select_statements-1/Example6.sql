@@ -20,7 +20,6 @@ SELECT first_name, last_name
 FROM Customers
 LIMIT 2 OFFSET 3;
 
-
-SELECT * FROM Customers`
-LIMIT 2 OFFSET 1
-ORDER BY customer_id DESC;
+SELECT * FROM Customers
+ORDER BY customer_id ASC
+LIMIT 2 OFFSET 1;
